@@ -1,6 +1,6 @@
 # Hola, soy Fabrizio 👋
 
-**Analista de Datos Junior** | Estudiante de Ingeniería de Sistemas | Lima, Perú 🇵🇪
+**Analista de Datos** | Estudiante de Ingeniería de Sistemas | Lima, Perú 🇵🇪
 
 Trabajo con datos y redes: consulto y transformo información en SQL Server, la automatizo con Excel (Power Query) y Python, y vengo de un perfil de infraestructura y soporte TI que me da una visión completa de cómo viaja y se almacena la información.
 
@@ -41,8 +41,8 @@ Trabajo con datos y redes: consulto y transformo información en SQL Server, la 
 
 ## 📫 Contacto
 
-- LinkedIn: [tu-perfil-de-linkedin]
-- Correo: [tu-correo]
+- LinkedIn: https://www.linkedin.com/in/fabrizio-andree-vasquez-atanacio/
+- Correo: fabrizioandreev@gmail.com
 
 ---
 
